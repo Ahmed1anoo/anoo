@@ -79,12 +79,12 @@
    "package": "com.nexus.agent",
    "source": "hosted",
    "license": "own",
-   "note": "نسخة بيتا تحت التجربة. النسخة الرسمية لسه ما نزلتش.",
-   "versionCode": 47,
-   "versionName": "1.0.13",
-   "sizeBytes": 8618547,
-   "sha256": "af8e4b24c8df808b60de68ac12ab57fcab10d779a88262d7193718eb548672d7",
-   "apk": "https://github.com/Ahmed1anoo/kingoftechnology/releases/download/nexusagent-1.0.13/AnooSmartChat-1.0.13.apk"
+   "note": "نسخة 3.1 بيتا: التحديث من العنوان الجديد. التوقيع اتغير، فامسح النسخة القديمة الأول.",
+   "versionCode": 75,
+   "versionName": "3.1",
+   "sizeBytes": 8870202,
+   "sha256": "a4902cd99d3667eace6d4f35e57e0e5ad79db8f1df3d5aa73867517b878df022",
+   "apk": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.1.apk"
   },
   {
    "id": "realme-dex",
