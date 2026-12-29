@@ -107,12 +107,12 @@
    "package": "com.anoo.store",
    "source": "hosted",
    "license": "own",
-   "note": "ده المتجر اللي في إيدك — لو نزّلته تاني بيتحدّث نفسه",
-   "versionCode": 3,
-   "versionName": "1.2.0",
-   "sizeBytes": 100066,
-   "sha256": "08f1912453796a9388561cd895bdde683a33cec7401de1535c7e9b09fd52bd23",
-   "apk": "https://github.com/Ahmed1anoo/anoo/releases/download/store-1.2.0/25-anoo-store-1.2.0.apk"
+   "note": "ده المتجر اللي في إيدك — التحديث بقى من العنوان الجديد، ولو نزّلته تاني بيتحدّث نفسه",
+   "versionCode": 4,
+   "versionName": "1.2.1",
+   "sizeBytes": 100042,
+   "sha256": "90074db6bc167a5b4e64a99c82b5d452ba9f1e66fefc83bbc26418991e74002d",
+   "apk": "https://ahmed1anoo.github.io/anoo/25-anoo-store-1.2.1.apk"
   },
   {
    "id": "termux",
