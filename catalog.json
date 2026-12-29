@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 1.0.5: اقرا العنصر بكل سطوره",
-   "versionCode": 116,
-   "versionName": "1.0.5",
+   "note": "بصيرة 1.0.6: القراءة المستمرة",
+   "versionCode": 117,
+   "versionName": "1.0.6",
    "sizeBytes": 26176298,
-   "sha256": "6f3841217349c9483e2a6048f35a1f70a2853c27e02b29f51462b1c529d4d760",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.5.apk"
+   "sha256": "954fefc2a3313b67d44c2ee83aaae8137d768200d9759e7689f259198a183968",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.6.apk"
   },
   {
    "id": "anoo-launcher",
