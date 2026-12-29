@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-25",
+ "generated": "2026-12-29",
  "apps": [
   {
    "id": "baseera",
@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 1.0.6: القراءة المستمرة",
-   "versionCode": 117,
-   "versionName": "1.0.6",
+   "note": "بصيرة 1.0.7: التحديث بقى من العنوان الجديد",
+   "versionCode": 118,
+   "versionName": "1.0.7",
    "sizeBytes": 26176298,
-   "sha256": "954fefc2a3313b67d44c2ee83aaae8137d768200d9759e7689f259198a183968",
-   "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.6.apk"
+   "sha256": "a2fdf6ea7c07a46cf29a34f54556a461646f32b03bcef0746ef2385dbb0497d7",
+   "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.7.apk"
   },
   {
    "id": "anoo-launcher",
