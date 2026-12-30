@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 1.0.7: التحديث بقى من العنوان الجديد",
-   "versionCode": 118,
-   "versionName": "1.0.7",
+   "note": "بصيرة 1.0.8: تأخير اللمس وتأخير التفعيل",
+   "versionCode": 119,
+   "versionName": "1.0.8",
    "sizeBytes": 26176298,
-   "sha256": "a2fdf6ea7c07a46cf29a34f54556a461646f32b03bcef0746ef2385dbb0497d7",
-   "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.7.apk"
+   "sha256": "18cf79adc6ff25cfde8e24ee3394ca9638a25be30f1b29a1898873736aed7356",
+   "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.8.apk"
   },
   {
    "id": "anoo-launcher",
